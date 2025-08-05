@@ -47,9 +47,9 @@ class PostListSerializer(serializers.ModelSerializer):
       "image",
       "comments_cnt",
       "tags",
-      "likes",
+      "like",
     ]
-    read_only_fields = ["id", "created_at", "updated_at", "comments_cnt", "likes"]
+    read_only_fields = ["id", "created_at", "updated_at", "comments_cnt", "like"]
 
 class CommentSerializer(serializers.ModelSerializer):
   class Meta:
